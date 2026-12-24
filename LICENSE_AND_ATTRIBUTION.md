@@ -1,6 +1,6 @@
 # License & Attribution Summary (Clean-Room Resolution)
 
-> **Release status:** Strictly local clean-room release package. **Do NOT push, publish, or distribute publicly** until Ben Jensen gives explicit final approval for public publication.
+> **Release status:** Published clean-room release (`InsulinRiver/project-newton-m1`, 2026-12-24).
 
 ## 1. Clean-Room Resolution (2026-12-24)
 

@@ -1,6 +1,6 @@
 # Project Newton — Milestone 1 (M1): Machine-Checked Parametric Bounded Payor in `TAct`
 
-> **STATUS: STRICTLY LOCAL CLEAN-ROOM RELEASE PACKAGE — DO NOT PUBLISH OR PUSH PUBLICLY WITHOUT BEN JENSEN'S EXPLICIT FINAL OK.**
+> **STATUS: PUBLISHED CLEAN-ROOM RELEASE (2026-12-24).**
 > Every file in this package is authored solely by Project Newton. Zero files from upstream `ColombanD/open-source-game-theory` (`colomban-route-b`, commit `3f994641ad0d28728ea0a282631c1a09abbc765a`) are bundled; upstream is pinned by commit reference only for independent reproducers. See [`LICENSE_AND_ATTRIBUTION.md`](LICENSE_AND_ATTRIBUTION.md).
 
 ## What This Repository Contains
